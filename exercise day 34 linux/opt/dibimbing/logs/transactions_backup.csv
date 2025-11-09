@@ -1,0 +1,5 @@
+produk_id,transaksi_id,total_harga
+P001,T001,250000
+P002,T002,175000
+P001,T003,250000
+P003,T004,320000
